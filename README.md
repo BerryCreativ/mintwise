@@ -87,6 +87,10 @@ Data provided by [CoinGecko](https://www.coingecko.com/en/api).
 
 For information only. Not financial advice, and not an endorsement of any token.
 
+## About
+
+We're a small business, and we're excited and eager to be part of history in the blockchain community.
+
 ## Licence
 
 MIT, see [LICENSE](LICENSE). Copyright Berry Creative LLC.
